@@ -18,6 +18,7 @@ Building high-performance, scalable web apps that deliver exceptional user exper
 - **[Refinitiv-Style Financial UI](link-to-repo)** – API-driven data viz
 -->
 ### 📍 Currently
-- Open to Bangalore opportunities (Immediate Joinee)
+- Working in Bangalore
+- Looking forward for Bangalore opportunities (Immediate Joinee)
 
 <!--💼 [Resume](https://drive.google.com/your-resume) | [LinkedIn](https://linkedin.com/in/mahua-chanda-95669832) | [Portfolio](https://your-vercel-link)-->
