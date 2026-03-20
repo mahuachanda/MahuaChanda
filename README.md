@@ -1,16 +1,23 @@
-## Hi there 👋
+## # Hi, I'm Mahua Chanda 👋
 
+**Senior Frontend Engineer | React.js | Redux | LLM/AI Integration | 8+ Years**
+
+Building high-performance, scalable web apps that deliver exceptional user experiences.
+
+### 🛠 Tech Stack
+- **Frontend**: React.js, Redux, TypeScript, Next.js, Tailwind CSS
+- **Tools**: Webpack, React Router, JEST
+- **AI**: LLM Chatbots (Gemini, ollama)
+- **Others**: CI/CD, Docker, Performance Optimization (Lighthouse 90+), WCAG Accessibility
+
+### 🚀 Featured Projects
+- **[AI Insurance Chatbot](link-to-repo)** – LLM-powered policy manager
+- **[Modern Portfolio](link-to-repo)** – Next.js + GitHub API
+-  **[React RealTime Application](link-to-repo)** – React + Next.js + AI
 <!--
-**mahuachanda/MahuaChanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- **[Refinitiv-Style Financial UI](link-to-repo)** – API-driven data viz
 -->
+### 📍 Currently
+- Open to Bangalore opportunities (Immediate Joinee)
+
+<!--💼 [Resume](https://drive.google.com/your-resume) | [LinkedIn](https://linkedin.com/in/mahua-chanda-95669832) | [Portfolio](https://your-vercel-link)-->
