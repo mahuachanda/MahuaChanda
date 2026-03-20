@@ -3,6 +3,7 @@
 **Senior Frontend Engineer | React.js | Redux | LLM/AI Integration | 8+ Years**
 
 Building high-performance, scalable web apps that deliver exceptional user experiences.
+🌱 Continuously learning and implementing modern web development practices to build performant and responsive applications.
 
 ### 🛠 Tech Stack
 - **Frontend**: React.js, Redux, TypeScript, Next.js, Tailwind CSS
