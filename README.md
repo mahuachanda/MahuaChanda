@@ -12,14 +12,10 @@ Building high-performance, scalable web apps that deliver exceptional user exper
 - **Others**: CI/CD, Docker, Performance Optimization (Lighthouse 90+), WCAG Accessibility
 
 ### 🚀 Featured Projects
-- **[AI Insurance Chatbot](link-to-repo)** – LLM-powered policy manager
-- **[Modern Portfolio](link-to-repo)** – Next.js + GitHub API
--  **[React RealTime Application](link-to-repo)** – React + Next.js + AI
-<!--
-- **[Refinitiv-Style Financial UI](link-to-repo)** – API-driven data viz
--->
+
+
 ### 📍 Currently
 - Working in Bangalore
-- Looking forward for Bangalore opportunities (Immediate Joinee)
+- Looking forward for Bangalore opportunities 
 
-<!--💼 [Resume](https://drive.google.com/your-resume) | [LinkedIn](https://linkedin.com/in/mahua-chanda-95669832) | [Portfolio](https://your-vercel-link)-->
+
